@@ -348,6 +348,9 @@ namespace XV2_Xml_Serializer
                                 case ".cbs":
                                     Xv2CoreLib.CBS.CBS_File.Parse(fileLocation, true);
                                     break;
+                                case ".sts":
+                                    Xv2CoreLib.STS.STS_File.Parse(fileLocation, true);
+                                    break;
                                 case ".xml":
                                     LoadXmlInitial(fileLocation);
                                     break;
@@ -673,6 +676,9 @@ namespace XV2_Xml_Serializer
                         break;
                     case ".cbs":
                         Xv2CoreLib.CBS.CBS_File.Write(fileLocation);
+                        break;
+                    case ".sts":
+                        Xv2CoreLib.STS.STS_File.Write(fileLocation);
                         break;
                     default:
                         FileTypeNotSupported(fileLocation);
